@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProDigy | Expert Stopwatch</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="header-arc"></div>
+
+    <div class="stopwatch-container">
+        <header>
+            <div class="logo-area">
+                <span class="dot"></span>
+                <h1>PRECISION CORE</h1>
+            </div>
+            <div class="status-indicator" id="status">System Ready</div>
+        </header>
+
+        <div class="display-container">
+            <div class="time-display" id="display">
+                00:00:00<span class="ms">.00</span>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="startBtn" class="btn btn-start">Start</button>
+            <button id="pauseBtn" class="btn btn-pause" disabled>Pause</button>
+            <button id="lapBtn" class="btn btn-lap" disabled>Lap</button>
+            <button id="resetBtn" class="btn btn-reset">Reset</button>
+        </div>
+
+        <div class="laps-header">
+            <span>Lap History</span>
+            <div class="lap-actions">
+                <button id="downloadBtn" class="action-link" title="Download Laps">💾 Export</button>
+                <button id="clearLapsBtn" class="action-link" title="Clear All">🗑️ Clear</button>
+            </div>
+        </div>
+
+        <div class="laps-wrapper">
+            <ul id="lapsList"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
